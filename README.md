@@ -29,4 +29,4 @@ Maze Toy Adventure（玩具迷宫大冒险）: [English](maze-toy-adventure/) ·
 
 Toy Match Garden（玩具花园）: [English](toy-match-garden/) · [简体中文](toy-match-garden/zh.html). Toyloom Games, `com.toyloom.game.match.garden`; current offline native build, local saves, virtual-coin shop, no integrated SUD or advertising SDK.
 
-Rotate Rings Playtest: [Privacy Policy](rotate-rings/) · [隐私政策](rotate-rings/zh.html) · [Terms of Use](rotate-rings/terms.html) · [使用条款](rotate-rings/terms-zh.html).
+Rotate Rings: [Privacy Policy](rotate-rings/) · [隐私政策](rotate-rings/zh.html) · [Terms of Use](rotate-rings/terms.html) · [使用条款](rotate-rings/terms-zh.html).
